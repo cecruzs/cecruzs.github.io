@@ -13,9 +13,7 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-head_scripts:
-  - https://cdn.jsdelivr.net/npm/academicons@1.9.4/css/academicons.min.css
-  
+
 title: Cristian E. Cruz 
 email: cristiancruz@disroot.org
 description: >- # this means to ignore newlines until "baseurl:"
@@ -68,13 +66,9 @@ author:
       icon: "fas fa-fw fa-envelope"
       url: "mailto:cristiancruz@disroot.org"
       
-    - label: "ORCID"
-      icon: "ai ai-orcid"
-      url: "https://orcid.org/0009-0000-0544-4485"
-      
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/"
+      url: "https://github.com/cecruzs"
 
 #footer:
  # links:
