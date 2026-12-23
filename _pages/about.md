@@ -1,9 +1,9 @@
 ---
-title: "Sobre mi"
+title: "About me"
 permalink: /about/
 layout: single
 author_profile: true
 ---
 
-Estudiante de biologia en la Universidad Nacional Autonoma de Honduras.
-Mi intereses incluyen; herpetología, analísis de datos, programación, software libre.
+Biology undergraduate student at the National Autonomous University of Honduras (UNAH).
+My interests include herpetology, programming, and free and open-source software.
