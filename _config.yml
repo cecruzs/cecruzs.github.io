@@ -60,7 +60,7 @@ plugins:
 author:
   name   : "Cristian E. Cruz"
   avatar : "/assets/images/IMG_2089.JPG"
-  bio    : "Estudiante de Biología · Honduras"
+  bio    : "Biology student · Honduras"
   location: "Tegucigalpa, Honduras"
   links:
     - label: "Email"
